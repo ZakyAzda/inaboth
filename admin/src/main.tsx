@@ -11,10 +11,13 @@ function Lab() {
   return (
     <LangContext.Provider value={lang}>
       <header className="top">
-        <h1>InaBooth · Generator Lab</h1>
+        <div className="brand">
+          <h1>InaBooth</h1>
+          <span className="badge">AI Creative Studio</span>
+        </div>
         <div className="row">
-          <label>
-            Role{" "}
+          <label style={{ flexDirection: "row", alignItems: "center", margin: 0 }}>
+            Role
             <select
               value={role}
               onChange={(e) => {
@@ -40,10 +43,10 @@ function Lab() {
         </div>
       </header>
       <main>
-        <p>
+        <p className="muted">
           {lang === "id"
-            ? "Lingkungan latihan lokal. Draf tersimpan selama backend berjalan."
-            : "Local workshop. Drafts are kept while the backend is running."}
+            ? "Studio desain frame otomatis berbasis AI · Buat tema, pratinjau 300 DPI, dan publikasikan ke katalog InaBooth."
+            : "AI-powered frame studio · Generate themes, 300 DPI previews, and publish to the InaBooth catalog."}
         </p>
         <Catalog roles={[role]} />
       </main>

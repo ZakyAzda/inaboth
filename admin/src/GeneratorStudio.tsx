@@ -64,15 +64,39 @@ type QualityReport = {
   problems: string[];
 };
 
+const QUICK_PROMPTS = [
+  {
+    label: "Wisuda Krem & Hijau",
+    prompt: "Buat bingkai wisuda bernuansa krem dan hijau dengan ornamen daun",
+  },
+  {
+    label: "Nusantara Batik",
+    prompt: "Bingkai batik kawung nusantara nuansa emas dan cokelat hangat",
+  },
+  {
+    label: "Korea Pastel",
+    prompt: "Photostrip korea pastel pink lembut dengan ornamen pita dan kilau",
+  },
+  {
+    label: "Retro 90s",
+    prompt: "Bingkai retro film klasik 90an dengan ornamen bintang dan titik",
+  },
+  {
+    label: "Minimalis",
+    prompt: "Bingkai minimalis modern monokrom bersih dan rapi",
+  },
+];
+
+const hexColor = (argb: number) =>
+  `#${(argb & 0xffffff).toString(16).padStart(6, "0")}`;
+
 export function GeneratorStudio({
   onUseDraft,
 }: {
   onUseDraft: (frame: FrameInput, layout: SmartLayout) => void;
 }) {
   const id = useContext(LangContext) === "id";
-  const [prompt, setPrompt] = useState(
-    "Buat bingkai wisuda bernuansa krem dan hijau dengan ornamen daun",
-  );
+  const [prompt, setPrompt] = useState(QUICK_PROMPTS[0].prompt);
   const [format, setFormat] = useState<PrintFormat>("strip");
   const [slotCount, setSlotCount] = useState(3);
   const [variantSeed, setVariantSeed] = useState(1);
@@ -166,124 +190,160 @@ export function GeneratorStudio({
 
   return (
     <section className="card">
-      <h3>
-        {id
-          ? "AI Creative Studio (Generate → Preview → Export)"
-          : "AI Creative Studio (Generate → Preview → Export)"}
-      </h3>
-      <form onSubmit={(e) => void generate(e)}>
-        <label>
-          {id ? "Prompt desain" : "Design prompt"}
-          <textarea
-            rows={2}
-            required
-            value={prompt}
-            disabled={busy}
-            onChange={(e) => setPrompt(e.target.value)}
-          />
-        </label>
-        <div className="row">
-          <label>
-            {id ? "Format cetak" : "Print format"}
-            <select
-              value={format}
-              disabled={busy}
-              onChange={(e) => {
-                const f = e.target.value as PrintFormat;
-                setFormat(f);
-                if (f === "strip" && slotCount > 4) setSlotCount(4);
-              }}
-            >
-              <option value="strip">Photo Strip 2×6 in (600×1800 px)</option>
-              <option value="4r">Photo 4R 4×6 in (1200×1800 px)</option>
-            </select>
-          </label>
-          <label>
-            {id ? "Jumlah foto" : "Photo slots"}
-            <select
-              value={slotCount}
-              disabled={busy}
-              onChange={(e) => setSlotCount(Number(e.target.value))}
-            >
-              {(format === "strip" ? [1, 2, 3, 4] : [1, 2, 3, 4, 5, 6]).map(
-                (n) => (
-                  <option key={n} value={n}>
-                    {n} {id ? "foto" : "photos"}
-                  </option>
-                ),
-              )}
-            </select>
-          </label>
-        </div>
-        <ErrorNote error={error} />
-        <div className="row">
-          <button type="submit" disabled={busy}>
-            {busy
-              ? id
-                ? "Menghasilkan…"
-                : "Generating…"
-              : id
-                ? "Generate & Preview"
-                : "Generate & Preview"}
-          </button>
-          {generated && (
-            <button
-              type="button"
-              disabled={busy}
-              onClick={(e) => {
-                const next = variantSeed + 1;
-                setVariantSeed(next);
-                void generate(e, next);
-              }}
-            >
-              {id ? "Regenerasi Varian" : "Regenerate Variant"}
-            </button>
-          )}
-        </div>
-      </form>
+      <div className="row" style={{ justifyContent: "space-between", marginBottom: "0.75rem" }}>
+        <h3 style={{ margin: 0 }}>AI Creative Studio</h3>
+        <span className="badge">Generate → Preview → Export</span>
+      </div>
 
-      {generated && (
-        <div style={{ marginTop: "1rem" }}>
-          <p>
-            <strong>{generated.theme.title[id ? "id" : "en"]}</strong> ·{" "}
-            {generated.frame.category} · {generated.layout.dimensions.width}×
-            {generated.layout.dimensions.height}px @ 300 DPI ·{" "}
-            {generated.provider} (${generated.usage.estimatedCostUsd.toFixed(6)})
-          </p>
-          <p className="muted">
-            Font: {generated.theme.typography.headingFont} /{" "}
-            {generated.theme.typography.bodyFont} (
-            {generated.theme.typography.license})
-          </p>
-          {previewUrl && (
-            <img
-              src={previewUrl}
-              alt="Preview frame"
-              style={{
-                maxHeight: "340px",
-                border: "1px solid #ccc",
-                display: "block",
-                margin: "0.5rem 0",
-              }}
+      <div className="studio-grid">
+        <form onSubmit={(e) => void generate(e)}>
+          <label>
+            {id ? "Prompt desain" : "Design prompt"}
+            <textarea
+              rows={3}
+              required
+              value={prompt}
+              disabled={busy}
+              onChange={(e) => setPrompt(e.target.value)}
             />
+          </label>
+
+          <div className="chips">
+            {QUICK_PROMPTS.map((preset) => (
+              <button
+                key={preset.label}
+                type="button"
+                className="chip"
+                disabled={busy}
+                onClick={() => setPrompt(preset.prompt)}
+              >
+                {preset.label}
+              </button>
+            ))}
+          </div>
+
+          <div className="row">
+            <label style={{ flex: 1 }}>
+              {id ? "Format cetak" : "Print format"}
+              <select
+                value={format}
+                disabled={busy}
+                onChange={(e) => {
+                  const f = e.target.value as PrintFormat;
+                  setFormat(f);
+                  if (f === "strip" && slotCount > 4) setSlotCount(4);
+                }}
+              >
+                <option value="strip">Photo Strip 2×6 in (600×1800 px)</option>
+                <option value="4r">Photo 4R 4×6 in (1200×1800 px)</option>
+              </select>
+            </label>
+            <label style={{ minWidth: "8rem" }}>
+              {id ? "Jumlah foto" : "Photo slots"}
+              <select
+                value={slotCount}
+                disabled={busy}
+                onChange={(e) => setSlotCount(Number(e.target.value))}
+              >
+                {(format === "strip" ? [1, 2, 3, 4] : [1, 2, 3, 4, 5, 6]).map(
+                  (n) => (
+                    <option key={n} value={n}>
+                      {n} {id ? "foto" : "photos"}
+                    </option>
+                  ),
+                )}
+              </select>
+            </label>
+          </div>
+
+          <ErrorNote error={error} />
+
+          <div className="row" style={{ marginTop: "0.75rem" }}>
+            <button type="submit" className="primary" disabled={busy}>
+              {busy
+                ? id
+                  ? "Menghasilkan…"
+                  : "Generating…"
+                : "Generate & Preview"}
+            </button>
+            {generated && (
+              <button
+                type="button"
+                disabled={busy}
+                onClick={(e) => {
+                  const next = variantSeed + 1;
+                  setVariantSeed(next);
+                  void generate(e, next);
+                }}
+              >
+                {id ? "Regenerasi Varian" : "Regenerate Variant"}
+              </button>
+            )}
+          </div>
+
+          {generated && (
+            <div style={{ marginTop: "1rem", paddingTop: "0.9rem", borderTop: "1px solid var(--line)" }}>
+              <div className="row" style={{ justifyContent: "space-between" }}>
+                <strong>{generated.theme.title[id ? "id" : "en"]}</strong>
+                <span className="badge">{generated.frame.category}</span>
+              </div>
+              <p className="muted" style={{ margin: "0.35rem 0" }}>
+                {generated.layout.dimensions.width}×{generated.layout.dimensions.height}px @ 300 DPI ·{" "}
+                {generated.provider} (${generated.usage.estimatedCostUsd.toFixed(6)})
+              </p>
+              <p className="muted" style={{ margin: "0.25rem 0" }}>
+                Font: {generated.theme.typography.headingFont} /{" "}
+                {generated.theme.typography.bodyFont} ({generated.theme.typography.license})
+              </p>
+              <div className="swatches" title="Palet Warna">
+                {Object.entries(generated.frame.palette).map(([k, val]) => (
+                  <span
+                    key={k}
+                    className="swatch"
+                    style={{ background: hexColor(val) }}
+                    title={`${k}: ${hexColor(val)}`}
+                  />
+                ))}
+              </div>
+              <div className="row" style={{ marginTop: "0.75rem" }}>
+                <button type="button" disabled={busy} onClick={() => void exportPng()}>
+                  {id ? "Ekspor PNG 300 DPI" : "Export 300 DPI PNG"}
+                </button>
+                <button type="button" className="primary" disabled={busy} onClick={sendToEditor}>
+                  {id ? "Edit & Simpan Draf" : "Edit & Save Draft"}
+                </button>
+              </div>
+            </div>
           )}
-          {quality && (
-            <p role="status">
-              {quality.passed
-                ? `Validasi Kualitas LOLOS (${quality.checks.dimensions.actual}, 300 DPI, Alpha OK)`
-                : `Validasi Gagal: ${quality.problems.join("; ")}`}
+        </form>
+
+        <div className="preview-stage">
+          {previewUrl ? (
+            <>
+              <img src={previewUrl} alt="Preview frame" />
+              {quality && (
+                <p role="status" style={{ marginTop: "0.85rem", marginBottom: 0 }}>
+                  {quality.passed ? (
+                    <span className="badge ok">
+                      LOLOS · {quality.checks.dimensions.actual} · 300 DPI · Alpha OK
+                    </span>
+                  ) : (
+                    <span className="error">
+                      Validasi Gagal: {quality.problems.join("; ")}
+                    </span>
+                  )}
+                </p>
+              )}
+            </>
+          ) : (
+            <p className="muted">
+              {id
+                ? "Klik \"Generate & Preview\" untuk melihat hasil frame 300 DPI di sini."
+                : "Click \"Generate & Preview\" to render the 300 DPI frame here."}
             </p>
           )}
-          <div className="row">
-            <button type="button" disabled={busy} onClick={() => void exportPng()}>
-              {id ? "Ekspor PNG 300 DPI" : "Export 300 DPI PNG"}
-            </button>
-            <button type="button" disabled={busy} onClick={sendToEditor}>
-              {id ? "Edit & Simpan Draf" : "Edit & Save Draft"}
-            </button>
-          </div>
         </div>
-      )}
+      </div>
     </section>
   );
 }
