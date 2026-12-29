@@ -1,0 +1,225 @@
+{
+  "total": 20,
+  "items": [
+    {
+      "id": "frame_101",
+      "version": 1,
+      "nameId": "Wisuda Elegan",
+      "category": "graduation",
+      "format": "STRIP (600x1800)",
+      "slots": 3,
+      "sha256": "b3db630efa03",
+      "pngBytes": 53498,
+      "passed": true
+    },
+    {
+      "id": "frame_102",
+      "version": 1,
+      "nameId": "Wisuda Elegan",
+      "category": "graduation",
+      "format": "4R (1200x1800)",
+      "slots": 4,
+      "sha256": "f3a0f4d9d714",
+      "pngBytes": 95401,
+      "passed": true
+    },
+    {
+      "id": "frame_103",
+      "version": 1,
+      "nameId": "Wisuda Elegan",
+      "category": "graduation",
+      "format": "4R (1200x1800)",
+      "slots": 1,
+      "sha256": "cd3a96cbe65c",
+      "pngBytes": 76247,
+      "passed": true
+    },
+    {
+      "id": "frame_104",
+      "version": 1,
+      "nameId": "Pesona Nusantara",
+      "category": "nusantara",
+      "format": "STRIP (600x1800)",
+      "slots": 4,
+      "sha256": "a353c4d63edb",
+      "pngBytes": 77536,
+      "passed": true
+    },
+    {
+      "id": "frame_105",
+      "version": 1,
+      "nameId": "Pesona Nusantara",
+      "category": "nusantara",
+      "format": "4R (1200x1800)",
+      "slots": 6,
+      "sha256": "c620a833bb1d",
+      "pngBytes": 147621,
+      "passed": true
+    },
+    {
+      "id": "frame_106",
+      "version": 1,
+      "nameId": "Pesona Nusantara",
+      "category": "nusantara",
+      "format": "4R (1200x1800)",
+      "slots": 2,
+      "sha256": "a4340d4e0fb9",
+      "pngBytes": 120466,
+      "passed": true
+    },
+    {
+      "id": "frame_107",
+      "version": 1,
+      "nameId": "Pastel Seoul",
+      "category": "korean",
+      "format": "STRIP (600x1800)",
+      "slots": 3,
+      "sha256": "a93cf359978b",
+      "pngBytes": 43806,
+      "passed": true
+    },
+    {
+      "id": "frame_108",
+      "version": 1,
+      "nameId": "Pastel Seoul",
+      "category": "korean",
+      "format": "4R (1200x1800)",
+      "slots": 4,
+      "sha256": "b2cca7ec7b2b",
+      "pngBytes": 79887,
+      "passed": true
+    },
+    {
+      "id": "frame_109",
+      "version": 1,
+      "nameId": "Pastel Seoul",
+      "category": "korean",
+      "format": "STRIP (600x1800)",
+      "slots": 2,
+      "sha256": "f87217397706",
+      "pngBytes": 44556,
+      "passed": true
+    },
+    {
+      "id": "frame_110",
+      "version": 1,
+      "nameId": "Kilas Retro",
+      "category": "retro",
+      "format": "STRIP (600x1800)",
+      "slots": 4,
+      "sha256": "380312fc6573",
+      "pngBytes": 49970,
+      "passed": true
+    },
+    {
+      "id": "frame_111",
+      "version": 1,
+      "nameId": "Kilas Retro",
+      "category": "retro",
+      "format": "4R (1200x1800)",
+      "slots": 5,
+      "sha256": "46105d6f7b95",
+      "pngBytes": 81491,
+      "passed": true
+    },
+    {
+      "id": "frame_112",
+      "version": 1,
+      "nameId": "Kilas Retro",
+      "category": "retro",
+      "format": "4R (1200x1800)",
+      "slots": 3,
+      "sha256": "f0c6da534a96",
+      "pngBytes": 82675,
+      "passed": true
+    },
+    {
+      "id": "frame_113",
+      "version": 1,
+      "nameId": "Pesta Meriah",
+      "category": "birthday",
+      "format": "STRIP (600x1800)",
+      "slots": 3,
+      "sha256": "13f34d055264",
+      "pngBytes": 41536,
+      "passed": true
+    },
+    {
+      "id": "frame_114",
+      "version": 1,
+      "nameId": "Pesta Meriah",
+      "category": "birthday",
+      "format": "4R (1200x1800)",
+      "slots": 4,
+      "sha256": "23f1887af039",
+      "pngBytes": 91316,
+      "passed": true
+    },
+    {
+      "id": "frame_115",
+      "version": 1,
+      "nameId": "Pesta Meriah",
+      "category": "birthday",
+      "format": "STRIP (600x1800)",
+      "slots": 1,
+      "sha256": "b50fc5f1b136",
+      "pngBytes": 39875,
+      "passed": true
+    },
+    {
+      "id": "frame_116",
+      "version": 1,
+      "nameId": "Momen Berdua",
+      "category": "couple",
+      "format": "STRIP (600x1800)",
+      "slots": 2,
+      "sha256": "1c4eb7067233",
+      "pngBytes": 56953,
+      "passed": true
+    },
+    {
+      "id": "frame_117",
+      "version": 1,
+      "nameId": "Momen Berdua",
+      "category": "couple",
+      "format": "4R (1200x1800)",
+      "slots": 4,
+      "sha256": "eb98701cc130",
+      "pngBytes": 121680,
+      "passed": true
+    },
+    {
+      "id": "frame_118",
+      "version": 1,
+      "nameId": "Momen Berdua",
+      "category": "couple",
+      "format": "4R (1200x1800)",
+      "slots": 2,
+      "sha256": "f13ead849465",
+      "pngBytes": 97176,
+      "passed": true
+    },
+    {
+      "id": "frame_119",
+      "version": 1,
+      "nameId": "Garis Minimalis",
+      "category": "minimalist",
+      "format": "STRIP (600x1800)",
+      "slots": 3,
+      "sha256": "8c8ed3b2d0ce",
+      "pngBytes": 29480,
+      "passed": true
+    },
+    {
+      "id": "frame_120",
+      "version": 1,
+      "nameId": "Garis Minimalis",
+      "category": "minimalist",
+      "format": "4R (1200x1800)",
+      "slots": 6,
+      "sha256": "e8cf6ca3a316",
+      "pngBytes": 69307,
+      "passed": true
+    }
+  ]
+}

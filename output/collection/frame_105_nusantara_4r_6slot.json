@@ -1,0 +1,277 @@
+{
+  "frame": {
+    "id": "frame_105",
+    "name": {
+      "id": "Pesona Nusantara",
+      "en": "Nusantara Heritage (Kolase Kelua"
+    },
+    "category": "nusantara",
+    "premium": true,
+    "filmSafe": false,
+    "palette": {
+      "paper": 4294702308,
+      "ink": 4281015570,
+      "accent": 4288559908,
+      "accent2": 4290939692,
+      "soft": 4293844676
+    },
+    "layers": [
+      {
+        "type": "paper",
+        "pattern": "kawung",
+        "role": "soft",
+        "opacity": 0.35
+      },
+      {
+        "type": "border",
+        "style": "scallop",
+        "role": "ink",
+        "inset": 0.018,
+        "width": 0.005
+      },
+      {
+        "type": "band",
+        "pattern": "diamonds",
+        "zone": "top",
+        "role": "accent",
+        "role2": "accent2",
+        "thickness": 0.14
+      },
+      {
+        "type": "corner",
+        "glyph": "flower",
+        "role": "accent",
+        "size": 0.05
+      },
+      {
+        "type": "scatter",
+        "glyph": "diamond",
+        "role": "accent2",
+        "zone": "margins",
+        "count": 11,
+        "size": 0.036,
+        "seed": 122
+      }
+    ],
+    "label": {
+      "id": "Pesona Nusantara",
+      "en": "Nusantara Heritage (Kola"
+    },
+    "rights": {
+      "author": "InaBooth AI Studio",
+      "license": "Original work for Inatechno (proprietary).",
+      "origin": "Generated via inabooth-semantic-v1",
+      "created": "2026-12-28",
+      "licenseConfirmed": true
+    }
+  },
+  "layout": {
+    "schemaVersion": "1.0",
+    "format": "4r",
+    "dpi": 300,
+    "dimensions": {
+      "width": 1200,
+      "height": 1800
+    },
+    "slotCount": 6,
+    "spacing": {
+      "horizontal": 0.035,
+      "vertical": 0.028
+    },
+    "slots": [
+      {
+        "index": 1,
+        "x": 0.06,
+        "y": 0.09,
+        "width": 0.4225,
+        "height": 0.2447,
+        "aspectRatio": 1.1523,
+        "pixelRect": {
+          "x": 72,
+          "y": 162,
+          "width": 507,
+          "height": 440
+        }
+      },
+      {
+        "index": 2,
+        "x": 0.5175,
+        "y": 0.09,
+        "width": 0.4225,
+        "height": 0.2447,
+        "aspectRatio": 1.1523,
+        "pixelRect": {
+          "x": 621,
+          "y": 162,
+          "width": 507,
+          "height": 440
+        }
+      },
+      {
+        "index": 3,
+        "x": 0.06,
+        "y": 0.3627,
+        "width": 0.4225,
+        "height": 0.2447,
+        "aspectRatio": 1.1523,
+        "pixelRect": {
+          "x": 72,
+          "y": 653,
+          "width": 507,
+          "height": 440
+        }
+      },
+      {
+        "index": 4,
+        "x": 0.5175,
+        "y": 0.3627,
+        "width": 0.4225,
+        "height": 0.2447,
+        "aspectRatio": 1.1523,
+        "pixelRect": {
+          "x": 621,
+          "y": 653,
+          "width": 507,
+          "height": 440
+        }
+      },
+      {
+        "index": 5,
+        "x": 0.06,
+        "y": 0.6353,
+        "width": 0.4225,
+        "height": 0.2447,
+        "aspectRatio": 1.1523,
+        "pixelRect": {
+          "x": 72,
+          "y": 1144,
+          "width": 507,
+          "height": 440
+        }
+      },
+      {
+        "index": 6,
+        "x": 0.5175,
+        "y": 0.6353,
+        "width": 0.4225,
+        "height": 0.2447,
+        "aspectRatio": 1.1523,
+        "pixelRect": {
+          "x": 621,
+          "y": 1144,
+          "width": 507,
+          "height": 440
+        }
+      }
+    ],
+    "safeAreas": {
+      "top": {
+        "x": 0.06,
+        "y": 0.02,
+        "width": 0.88,
+        "height": 0.06
+      },
+      "caption": {
+        "x": 0.06,
+        "y": 0.89,
+        "width": 0.88,
+        "height": 0.054
+      },
+      "footer": {
+        "x": 0.06,
+        "y": 0.944,
+        "width": 0.88,
+        "height": 0.046
+      },
+      "margin": {
+        "top": 0.09,
+        "right": 0.06,
+        "bottom": 0.12,
+        "left": 0.06
+      }
+    },
+    "decorationZones": [
+      {
+        "x": 0.06,
+        "y": 0.02,
+        "width": 0.88,
+        "height": 0.06
+      },
+      {
+        "x": 0.06,
+        "y": 0.89,
+        "width": 0.88,
+        "height": 0.054
+      },
+      {
+        "x": 0.06,
+        "y": 0.944,
+        "width": 0.88,
+        "height": 0.046
+      },
+      {
+        "x": 0.01,
+        "y": 0.01,
+        "width": 0.045,
+        "height": 0.98
+      },
+      {
+        "x": 0.945,
+        "y": 0.01,
+        "width": 0.045,
+        "height": 0.98
+      }
+    ]
+  },
+  "entry": {
+    "id": "frame_105",
+    "version": 1,
+    "name": {
+      "en": "Nusantara Heritage (Kolase Kelua",
+      "id": "Pesona Nusantara"
+    },
+    "rights": {
+      "author": "InaBooth AI Studio",
+      "license": "Original work for Inatechno (proprietary).",
+      "origin": "Generated via inabooth-semantic-v1",
+      "created": "2026-12-28",
+      "licenseConfirmed": true
+    },
+    "definition": "{\"id\":\"frame_105\",\"version\":1,\"category\":\"nusantara\",\"premium\":true,\"filmSafe\":false,\"palette\":{\"paper\":4294702308,\"ink\":4281015570,\"accent\":4288559908,\"accent2\":4290939692,\"soft\":4293844676},\"layers\":[{\"type\":\"paper\",\"pattern\":\"kawung\",\"role\":\"soft\",\"opacity\":0.35},{\"type\":\"border\",\"style\":\"scallop\",\"role\":\"ink\",\"inset\":0.018,\"width\":0.005},{\"type\":\"band\",\"pattern\":\"diamonds\",\"zone\":\"top\",\"role\":\"accent\",\"role2\":\"accent2\",\"thickness\":0.14},{\"type\":\"corner\",\"glyph\":\"flower\",\"role\":\"accent\",\"size\":0.05},{\"type\":\"scatter\",\"glyph\":\"diamond\",\"role\":\"accent2\",\"zone\":\"margins\",\"count\":11,\"size\":0.036,\"seed\":122}],\"legacy\":null,\"label\":{\"en\":\"Nusantara Heritage (Kola\",\"id\":\"Pesona Nusantara\"}}",
+    "sha256": "c620a833bb1dd56f9974046f7e10e42d2708aa3f1f32a35f6b9322263d42064c"
+  },
+  "qualityReport": {
+    "passed": true,
+    "checks": {
+      "pngSignature": true,
+      "dimensions": {
+        "expected": "1200x1800",
+        "actual": "1200x1800",
+        "ok": true
+      },
+      "aspectRatio": {
+        "expected": 0.6667,
+        "actual": 0.6667,
+        "ok": true
+      },
+      "dpi300": {
+        "pixelsPerMeterX": 11811,
+        "pixelsPerMeterY": 11811,
+        "ok": true
+      },
+      "alphaChannel": {
+        "colorType": 6,
+        "hasTransparentSlots": true,
+        "ok": true
+      },
+      "fileSizeBytes": {
+        "value": 147621,
+        "maxBytes": 10485760,
+        "ok": true
+      },
+      "layoutValid": true,
+      "catalogCompatible": true
+    },
+    "problems": []
+  }
+}

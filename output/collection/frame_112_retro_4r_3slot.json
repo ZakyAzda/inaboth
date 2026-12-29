@@ -1,0 +1,235 @@
+{
+  "frame": {
+    "id": "frame_112",
+    "name": {
+      "id": "Kilas Retro",
+      "en": "Retro Flashback (Bingkai Klasik "
+    },
+    "category": "retro",
+    "premium": false,
+    "filmSafe": true,
+    "palette": {
+      "paper": 4294306774,
+      "ink": 4280491289,
+      "accent": 4291383093,
+      "accent2": 4281755789,
+      "soft": 4293318586
+    },
+    "layers": [
+      {
+        "type": "paper",
+        "pattern": "halftone",
+        "role": "soft",
+        "opacity": 0.35
+      },
+      {
+        "type": "border",
+        "style": "thick",
+        "role": "ink",
+        "inset": 0.018,
+        "width": 0.005
+      },
+      {
+        "type": "band",
+        "pattern": "sprockets",
+        "zone": "top",
+        "role": "accent",
+        "role2": "accent2",
+        "thickness": 0.14
+      },
+      {
+        "type": "corner",
+        "glyph": "star",
+        "role": "accent",
+        "size": 0.05
+      },
+      {
+        "type": "scatter",
+        "glyph": "dot",
+        "role": "accent2",
+        "zone": "margins",
+        "count": 11,
+        "size": 0.036,
+        "seed": 143
+      }
+    ],
+    "label": {
+      "id": "Kilas Retro",
+      "en": "Retro Flashback (Bingkai"
+    },
+    "rights": {
+      "author": "InaBooth AI Studio",
+      "license": "Original work for Inatechno (proprietary).",
+      "origin": "Generated via inabooth-semantic-v1",
+      "created": "2026-12-28",
+      "licenseConfirmed": true
+    }
+  },
+  "layout": {
+    "schemaVersion": "1.0",
+    "format": "4r",
+    "dpi": 300,
+    "dimensions": {
+      "width": 1200,
+      "height": 1800
+    },
+    "slotCount": 3,
+    "spacing": {
+      "horizontal": 0.035,
+      "vertical": 0.028
+    },
+    "slots": [
+      {
+        "index": 1,
+        "x": 0.06,
+        "y": 0.09,
+        "width": 0.88,
+        "height": 0.2447,
+        "aspectRatio": 2.4,
+        "pixelRect": {
+          "x": 72,
+          "y": 162,
+          "width": 1056,
+          "height": 440
+        }
+      },
+      {
+        "index": 2,
+        "x": 0.06,
+        "y": 0.3627,
+        "width": 0.88,
+        "height": 0.2447,
+        "aspectRatio": 2.4,
+        "pixelRect": {
+          "x": 72,
+          "y": 653,
+          "width": 1056,
+          "height": 440
+        }
+      },
+      {
+        "index": 3,
+        "x": 0.06,
+        "y": 0.6353,
+        "width": 0.88,
+        "height": 0.2447,
+        "aspectRatio": 2.4,
+        "pixelRect": {
+          "x": 72,
+          "y": 1144,
+          "width": 1056,
+          "height": 440
+        }
+      }
+    ],
+    "safeAreas": {
+      "top": {
+        "x": 0.06,
+        "y": 0.02,
+        "width": 0.88,
+        "height": 0.06
+      },
+      "caption": {
+        "x": 0.06,
+        "y": 0.89,
+        "width": 0.88,
+        "height": 0.054
+      },
+      "footer": {
+        "x": 0.06,
+        "y": 0.944,
+        "width": 0.88,
+        "height": 0.046
+      },
+      "margin": {
+        "top": 0.09,
+        "right": 0.06,
+        "bottom": 0.12,
+        "left": 0.06
+      }
+    },
+    "decorationZones": [
+      {
+        "x": 0.06,
+        "y": 0.02,
+        "width": 0.88,
+        "height": 0.06
+      },
+      {
+        "x": 0.06,
+        "y": 0.89,
+        "width": 0.88,
+        "height": 0.054
+      },
+      {
+        "x": 0.06,
+        "y": 0.944,
+        "width": 0.88,
+        "height": 0.046
+      },
+      {
+        "x": 0.01,
+        "y": 0.01,
+        "width": 0.045,
+        "height": 0.98
+      },
+      {
+        "x": 0.945,
+        "y": 0.01,
+        "width": 0.045,
+        "height": 0.98
+      }
+    ]
+  },
+  "entry": {
+    "id": "frame_112",
+    "version": 1,
+    "name": {
+      "en": "Retro Flashback (Bingkai Klasik ",
+      "id": "Kilas Retro"
+    },
+    "rights": {
+      "author": "InaBooth AI Studio",
+      "license": "Original work for Inatechno (proprietary).",
+      "origin": "Generated via inabooth-semantic-v1",
+      "created": "2026-12-28",
+      "licenseConfirmed": true
+    },
+    "definition": "{\"id\":\"frame_112\",\"version\":1,\"category\":\"retro\",\"premium\":false,\"filmSafe\":true,\"palette\":{\"paper\":4294306774,\"ink\":4280491289,\"accent\":4291383093,\"accent2\":4281755789,\"soft\":4293318586},\"layers\":[{\"type\":\"paper\",\"pattern\":\"halftone\",\"role\":\"soft\",\"opacity\":0.35},{\"type\":\"border\",\"style\":\"thick\",\"role\":\"ink\",\"inset\":0.018,\"width\":0.005},{\"type\":\"band\",\"pattern\":\"sprockets\",\"zone\":\"top\",\"role\":\"accent\",\"role2\":\"accent2\",\"thickness\":0.14},{\"type\":\"corner\",\"glyph\":\"star\",\"role\":\"accent\",\"size\":0.05},{\"type\":\"scatter\",\"glyph\":\"dot\",\"role\":\"accent2\",\"zone\":\"margins\",\"count\":11,\"size\":0.036,\"seed\":143}],\"legacy\":null,\"label\":{\"en\":\"Retro Flashback (Bingkai\",\"id\":\"Kilas Retro\"}}",
+    "sha256": "f0c6da534a9673bcbbb85b8b5e096908d0819bef654bd9956599f40dde7010b6"
+  },
+  "qualityReport": {
+    "passed": true,
+    "checks": {
+      "pngSignature": true,
+      "dimensions": {
+        "expected": "1200x1800",
+        "actual": "1200x1800",
+        "ok": true
+      },
+      "aspectRatio": {
+        "expected": 0.6667,
+        "actual": 0.6667,
+        "ok": true
+      },
+      "dpi300": {
+        "pixelsPerMeterX": 11811,
+        "pixelsPerMeterY": 11811,
+        "ok": true
+      },
+      "alphaChannel": {
+        "colorType": 6,
+        "hasTransparentSlots": true,
+        "ok": true
+      },
+      "fileSizeBytes": {
+        "value": 82675,
+        "maxBytes": 10485760,
+        "ok": true
+      },
+      "layoutValid": true,
+      "catalogCompatible": true
+    },
+    "problems": []
+  }
+}

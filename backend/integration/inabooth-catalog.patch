@@ -1,0 +1,75 @@
+--- a/admin/src/Catalog.tsx
++++ b/admin/src/Catalog.tsx
+@@ -1,6 +1,7 @@
+ import { useEffect, useState, type FormEvent } from "react";
+ import { ApiFailure, call, can, type Role } from "./api";
+ import { useT } from "./i18n";
++import { GeneratorImport } from "./GeneratorImport";
+ import {
+   Empty,
+   ErrorNote,
+@@ -11,7 +12,7 @@
+   when,
+ } from "./ui";
+ 
+-type FrameInput = {
++export type FrameInput = {
+   id: string;
+   name: { en: string; id: string };
+   category: string;
+@@ -527,7 +528,7 @@
+   const t = useT();
+   const frames = usePaged<FrameRow>("/v1/admin/catalog/frames");
+   const [selected, setSelected] = useState<string>();
+-  const [creating, setCreating] = useState(false);
++  const [initial, setInitial] = useState<FrameInput>();
+   const detail = useLoad<FrameRow>(
+     selected ? `/v1/admin/catalog/frames/${selected}` : null,
+   );
+@@ -539,20 +540,23 @@
+   return (
+     <section>
+       <h2>{t("catalog")}</h2>
+-      {can.editCatalog(roles) && !creating && (
+-        <button type="button" onClick={() => setCreating(true)}>
+-          {t("newDraft")}
+-        </button>
++      {can.editCatalog(roles) && !initial && (
++        <>
++          <button type="button" onClick={() => setInitial(blank())}>
++            {t("newDraft")}
++          </button>
++          <GeneratorImport onValidated={(proposal) => setInitial(proposal.frame)} />
++        </>
+       )}
+-      {creating && (
++      {initial && (
+         <FrameForm
+-          initial={blank()}
++          initial={initial}
+           onSaved={(row) => {
+-            setCreating(false);
++            setInitial(undefined);
+             setSelected(`${row.id}/${row.version}`);
+             void frames.reload();
+           }}
+-          onCancel={() => setCreating(false)}
++          onCancel={() => setInitial(undefined)}
+         />
+       )}
+       <ErrorNote error={frames.error} onRetry={frames.reload} />
+--- a/backend/src/app.ts
++++ b/backend/src/app.ts
+@@ -1,3 +1,4 @@
++import { AdminGeneratorController } from "./admin-generator.controller";
+ import "reflect-metadata";
+ import { randomUUID } from "node:crypto";
+ import {
+@@ -84,6 +85,7 @@
+       ReportsController,
+       AdminSessionController,
+       AdminCatalogController,
++      AdminGeneratorController,
+       AdminOperationsController,
+       AccountWebController,
+     ],

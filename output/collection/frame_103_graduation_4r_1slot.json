@@ -1,0 +1,207 @@
+{
+  "frame": {
+    "id": "frame_103",
+    "name": {
+      "id": "Wisuda Elegan",
+      "en": "Elegant Graduation (Potret Tungg"
+    },
+    "category": "graduation",
+    "premium": true,
+    "filmSafe": false,
+    "palette": {
+      "paper": 4294504932,
+      "ink": 4280169768,
+      "accent": 4282219093,
+      "accent2": 4291206214,
+      "soft": 4293192411
+    },
+    "layers": [
+      {
+        "type": "paper",
+        "pattern": "linen",
+        "role": "soft",
+        "opacity": 0.35
+      },
+      {
+        "type": "border",
+        "style": "double",
+        "role": "ink",
+        "inset": 0.018,
+        "width": 0.005
+      },
+      {
+        "type": "band",
+        "pattern": "tassels",
+        "zone": "top",
+        "role": "accent",
+        "role2": "accent2",
+        "thickness": 0.14
+      },
+      {
+        "type": "corner",
+        "glyph": "leaf",
+        "role": "accent",
+        "size": 0.05
+      },
+      {
+        "type": "scatter",
+        "glyph": "star",
+        "role": "accent2",
+        "zone": "margins",
+        "count": 16,
+        "size": 0.036,
+        "seed": 113
+      }
+    ],
+    "label": {
+      "id": "Wisuda Elegan",
+      "en": "Elegant Graduation (Potr"
+    },
+    "rights": {
+      "author": "InaBooth AI Studio",
+      "license": "Original work for Inatechno (proprietary).",
+      "origin": "Generated via inabooth-semantic-v1",
+      "created": "2026-12-28",
+      "licenseConfirmed": true
+    }
+  },
+  "layout": {
+    "schemaVersion": "1.0",
+    "format": "4r",
+    "dpi": 300,
+    "dimensions": {
+      "width": 1200,
+      "height": 1800
+    },
+    "slotCount": 1,
+    "spacing": {
+      "horizontal": 0.035,
+      "vertical": 0.028
+    },
+    "slots": [
+      {
+        "index": 1,
+        "x": 0.06,
+        "y": 0.09,
+        "width": 0.88,
+        "height": 0.79,
+        "aspectRatio": 0.7426,
+        "pixelRect": {
+          "x": 72,
+          "y": 162,
+          "width": 1056,
+          "height": 1422
+        }
+      }
+    ],
+    "safeAreas": {
+      "top": {
+        "x": 0.06,
+        "y": 0.02,
+        "width": 0.88,
+        "height": 0.06
+      },
+      "caption": {
+        "x": 0.06,
+        "y": 0.89,
+        "width": 0.88,
+        "height": 0.054
+      },
+      "footer": {
+        "x": 0.06,
+        "y": 0.944,
+        "width": 0.88,
+        "height": 0.046
+      },
+      "margin": {
+        "top": 0.09,
+        "right": 0.06,
+        "bottom": 0.12,
+        "left": 0.06
+      }
+    },
+    "decorationZones": [
+      {
+        "x": 0.06,
+        "y": 0.02,
+        "width": 0.88,
+        "height": 0.06
+      },
+      {
+        "x": 0.06,
+        "y": 0.89,
+        "width": 0.88,
+        "height": 0.054
+      },
+      {
+        "x": 0.06,
+        "y": 0.944,
+        "width": 0.88,
+        "height": 0.046
+      },
+      {
+        "x": 0.01,
+        "y": 0.01,
+        "width": 0.045,
+        "height": 0.98
+      },
+      {
+        "x": 0.945,
+        "y": 0.01,
+        "width": 0.045,
+        "height": 0.98
+      }
+    ]
+  },
+  "entry": {
+    "id": "frame_103",
+    "version": 1,
+    "name": {
+      "en": "Elegant Graduation (Potret Tungg",
+      "id": "Wisuda Elegan"
+    },
+    "rights": {
+      "author": "InaBooth AI Studio",
+      "license": "Original work for Inatechno (proprietary).",
+      "origin": "Generated via inabooth-semantic-v1",
+      "created": "2026-12-28",
+      "licenseConfirmed": true
+    },
+    "definition": "{\"id\":\"frame_103\",\"version\":1,\"category\":\"graduation\",\"premium\":true,\"filmSafe\":false,\"palette\":{\"paper\":4294504932,\"ink\":4280169768,\"accent\":4282219093,\"accent2\":4291206214,\"soft\":4293192411},\"layers\":[{\"type\":\"paper\",\"pattern\":\"linen\",\"role\":\"soft\",\"opacity\":0.35},{\"type\":\"border\",\"style\":\"double\",\"role\":\"ink\",\"inset\":0.018,\"width\":0.005},{\"type\":\"band\",\"pattern\":\"tassels\",\"zone\":\"top\",\"role\":\"accent\",\"role2\":\"accent2\",\"thickness\":0.14},{\"type\":\"corner\",\"glyph\":\"leaf\",\"role\":\"accent\",\"size\":0.05},{\"type\":\"scatter\",\"glyph\":\"star\",\"role\":\"accent2\",\"zone\":\"margins\",\"count\":16,\"size\":0.036,\"seed\":113}],\"legacy\":null,\"label\":{\"en\":\"Elegant Graduation (Potr\",\"id\":\"Wisuda Elegan\"}}",
+    "sha256": "cd3a96cbe65cc0f291562d305c6653973411ea71a23c0a08ea81eb30cdb7f5c2"
+  },
+  "qualityReport": {
+    "passed": true,
+    "checks": {
+      "pngSignature": true,
+      "dimensions": {
+        "expected": "1200x1800",
+        "actual": "1200x1800",
+        "ok": true
+      },
+      "aspectRatio": {
+        "expected": 0.6667,
+        "actual": 0.6667,
+        "ok": true
+      },
+      "dpi300": {
+        "pixelsPerMeterX": 11811,
+        "pixelsPerMeterY": 11811,
+        "ok": true
+      },
+      "alphaChannel": {
+        "colorType": 6,
+        "hasTransparentSlots": true,
+        "ok": true
+      },
+      "fileSizeBytes": {
+        "value": 76247,
+        "maxBytes": 10485760,
+        "ok": true
+      },
+      "layoutValid": true,
+      "catalogCompatible": true
+    },
+    "problems": []
+  }
+}

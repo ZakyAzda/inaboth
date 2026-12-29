@@ -1,0 +1,235 @@
+{
+  "frame": {
+    "id": "frame_101",
+    "name": {
+      "id": "Wisuda Elegan",
+      "en": "Elegant Graduation (Buat Bingkai"
+    },
+    "category": "graduation",
+    "premium": true,
+    "filmSafe": false,
+    "palette": {
+      "paper": 4294504932,
+      "ink": 4280169768,
+      "accent": 4282219093,
+      "accent2": 4291206214,
+      "soft": 4293192411
+    },
+    "layers": [
+      {
+        "type": "paper",
+        "pattern": "linen",
+        "role": "soft",
+        "opacity": 0.35
+      },
+      {
+        "type": "border",
+        "style": "double",
+        "role": "ink",
+        "inset": 0.018,
+        "width": 0.005
+      },
+      {
+        "type": "band",
+        "pattern": "tassels",
+        "zone": "top",
+        "role": "accent",
+        "role2": "accent2",
+        "thickness": 0.14
+      },
+      {
+        "type": "corner",
+        "glyph": "leaf",
+        "role": "accent",
+        "size": 0.05
+      },
+      {
+        "type": "scatter",
+        "glyph": "cap",
+        "role": "accent2",
+        "zone": "margins",
+        "count": 14,
+        "size": 0.036,
+        "seed": 111
+      }
+    ],
+    "label": {
+      "id": "Wisuda Elegan",
+      "en": "Elegant Graduation (Buat"
+    },
+    "rights": {
+      "author": "InaBooth AI Studio",
+      "license": "Original work for Inatechno (proprietary).",
+      "origin": "Generated via inabooth-semantic-v1",
+      "created": "2026-12-28",
+      "licenseConfirmed": true
+    }
+  },
+  "layout": {
+    "schemaVersion": "1.0",
+    "format": "strip",
+    "dpi": 300,
+    "dimensions": {
+      "width": 600,
+      "height": 1800
+    },
+    "slotCount": 3,
+    "spacing": {
+      "horizontal": 0,
+      "vertical": 0.025
+    },
+    "slots": [
+      {
+        "index": 1,
+        "x": 0.08,
+        "y": 0.09,
+        "width": 0.84,
+        "height": 0.2467,
+        "aspectRatio": 1.1351,
+        "pixelRect": {
+          "x": 48,
+          "y": 162,
+          "width": 504,
+          "height": 444
+        }
+      },
+      {
+        "index": 2,
+        "x": 0.08,
+        "y": 0.3617,
+        "width": 0.84,
+        "height": 0.2467,
+        "aspectRatio": 1.1351,
+        "pixelRect": {
+          "x": 48,
+          "y": 651,
+          "width": 504,
+          "height": 444
+        }
+      },
+      {
+        "index": 3,
+        "x": 0.08,
+        "y": 0.6333,
+        "width": 0.84,
+        "height": 0.2467,
+        "aspectRatio": 1.1351,
+        "pixelRect": {
+          "x": 48,
+          "y": 1140,
+          "width": 504,
+          "height": 444
+        }
+      }
+    ],
+    "safeAreas": {
+      "top": {
+        "x": 0.08,
+        "y": 0.02,
+        "width": 0.84,
+        "height": 0.06
+      },
+      "caption": {
+        "x": 0.08,
+        "y": 0.89,
+        "width": 0.84,
+        "height": 0.054
+      },
+      "footer": {
+        "x": 0.08,
+        "y": 0.944,
+        "width": 0.84,
+        "height": 0.046
+      },
+      "margin": {
+        "top": 0.09,
+        "right": 0.08,
+        "bottom": 0.12,
+        "left": 0.08
+      }
+    },
+    "decorationZones": [
+      {
+        "x": 0.08,
+        "y": 0.02,
+        "width": 0.84,
+        "height": 0.06
+      },
+      {
+        "x": 0.08,
+        "y": 0.89,
+        "width": 0.84,
+        "height": 0.054
+      },
+      {
+        "x": 0.08,
+        "y": 0.944,
+        "width": 0.84,
+        "height": 0.046
+      },
+      {
+        "x": 0.01,
+        "y": 0.01,
+        "width": 0.065,
+        "height": 0.98
+      },
+      {
+        "x": 0.925,
+        "y": 0.01,
+        "width": 0.065,
+        "height": 0.98
+      }
+    ]
+  },
+  "entry": {
+    "id": "frame_101",
+    "version": 1,
+    "name": {
+      "en": "Elegant Graduation (Buat Bingkai",
+      "id": "Wisuda Elegan"
+    },
+    "rights": {
+      "author": "InaBooth AI Studio",
+      "license": "Original work for Inatechno (proprietary).",
+      "origin": "Generated via inabooth-semantic-v1",
+      "created": "2026-12-28",
+      "licenseConfirmed": true
+    },
+    "definition": "{\"id\":\"frame_101\",\"version\":1,\"category\":\"graduation\",\"premium\":true,\"filmSafe\":false,\"palette\":{\"paper\":4294504932,\"ink\":4280169768,\"accent\":4282219093,\"accent2\":4291206214,\"soft\":4293192411},\"layers\":[{\"type\":\"paper\",\"pattern\":\"linen\",\"role\":\"soft\",\"opacity\":0.35},{\"type\":\"border\",\"style\":\"double\",\"role\":\"ink\",\"inset\":0.018,\"width\":0.005},{\"type\":\"band\",\"pattern\":\"tassels\",\"zone\":\"top\",\"role\":\"accent\",\"role2\":\"accent2\",\"thickness\":0.14},{\"type\":\"corner\",\"glyph\":\"leaf\",\"role\":\"accent\",\"size\":0.05},{\"type\":\"scatter\",\"glyph\":\"cap\",\"role\":\"accent2\",\"zone\":\"margins\",\"count\":14,\"size\":0.036,\"seed\":111}],\"legacy\":null,\"label\":{\"en\":\"Elegant Graduation (Buat\",\"id\":\"Wisuda Elegan\"}}",
+    "sha256": "b3db630efa038fc75949d5556a59b9ed4a8e99deb2181249dc0ede18bf97f528"
+  },
+  "qualityReport": {
+    "passed": true,
+    "checks": {
+      "pngSignature": true,
+      "dimensions": {
+        "expected": "600x1800",
+        "actual": "600x1800",
+        "ok": true
+      },
+      "aspectRatio": {
+        "expected": 0.3333,
+        "actual": 0.3333,
+        "ok": true
+      },
+      "dpi300": {
+        "pixelsPerMeterX": 11811,
+        "pixelsPerMeterY": 11811,
+        "ok": true
+      },
+      "alphaChannel": {
+        "colorType": 6,
+        "hasTransparentSlots": true,
+        "ok": true
+      },
+      "fileSizeBytes": {
+        "value": 53498,
+        "maxBytes": 10485760,
+        "ok": true
+      },
+      "layoutValid": true,
+      "catalogCompatible": true
+    },
+    "problems": []
+  }
+}

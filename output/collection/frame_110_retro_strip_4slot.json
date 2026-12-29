@@ -1,0 +1,249 @@
+{
+  "frame": {
+    "id": "frame_110",
+    "name": {
+      "id": "Kilas Retro",
+      "en": "Retro Flashback (Bingkai Retro F"
+    },
+    "category": "retro",
+    "premium": false,
+    "filmSafe": true,
+    "palette": {
+      "paper": 4279770158,
+      "ink": 4294440170,
+      "accent": 4294099278,
+      "accent2": 4285579699,
+      "soft": 4280691783
+    },
+    "layers": [
+      {
+        "type": "paper",
+        "pattern": "halftone",
+        "role": "soft",
+        "opacity": 0.35
+      },
+      {
+        "type": "border",
+        "style": "thick",
+        "role": "ink",
+        "inset": 0.018,
+        "width": 0.005
+      },
+      {
+        "type": "band",
+        "pattern": "sprockets",
+        "zone": "top",
+        "role": "accent",
+        "role2": "accent2",
+        "thickness": 0.14
+      },
+      {
+        "type": "corner",
+        "glyph": "star",
+        "role": "accent",
+        "size": 0.05
+      },
+      {
+        "type": "scatter",
+        "glyph": "dot",
+        "role": "accent2",
+        "zone": "margins",
+        "count": 16,
+        "size": 0.036,
+        "seed": 141
+      }
+    ],
+    "label": {
+      "id": "Kilas Retro",
+      "en": "Retro Flashback (Bingkai"
+    },
+    "rights": {
+      "author": "InaBooth AI Studio",
+      "license": "Original work for Inatechno (proprietary).",
+      "origin": "Generated via inabooth-semantic-v1",
+      "created": "2026-12-28",
+      "licenseConfirmed": true
+    }
+  },
+  "layout": {
+    "schemaVersion": "1.0",
+    "format": "strip",
+    "dpi": 300,
+    "dimensions": {
+      "width": 600,
+      "height": 1800
+    },
+    "slotCount": 4,
+    "spacing": {
+      "horizontal": 0,
+      "vertical": 0.025
+    },
+    "slots": [
+      {
+        "index": 1,
+        "x": 0.08,
+        "y": 0.09,
+        "width": 0.84,
+        "height": 0.1788,
+        "aspectRatio": 1.5652,
+        "pixelRect": {
+          "x": 48,
+          "y": 162,
+          "width": 504,
+          "height": 322
+        }
+      },
+      {
+        "index": 2,
+        "x": 0.08,
+        "y": 0.2938,
+        "width": 0.84,
+        "height": 0.1788,
+        "aspectRatio": 1.5652,
+        "pixelRect": {
+          "x": 48,
+          "y": 529,
+          "width": 504,
+          "height": 322
+        }
+      },
+      {
+        "index": 3,
+        "x": 0.08,
+        "y": 0.4975,
+        "width": 0.84,
+        "height": 0.1788,
+        "aspectRatio": 1.5652,
+        "pixelRect": {
+          "x": 48,
+          "y": 896,
+          "width": 504,
+          "height": 322
+        }
+      },
+      {
+        "index": 4,
+        "x": 0.08,
+        "y": 0.7013,
+        "width": 0.84,
+        "height": 0.1788,
+        "aspectRatio": 1.5652,
+        "pixelRect": {
+          "x": 48,
+          "y": 1262,
+          "width": 504,
+          "height": 322
+        }
+      }
+    ],
+    "safeAreas": {
+      "top": {
+        "x": 0.08,
+        "y": 0.02,
+        "width": 0.84,
+        "height": 0.06
+      },
+      "caption": {
+        "x": 0.08,
+        "y": 0.89,
+        "width": 0.84,
+        "height": 0.054
+      },
+      "footer": {
+        "x": 0.08,
+        "y": 0.944,
+        "width": 0.84,
+        "height": 0.046
+      },
+      "margin": {
+        "top": 0.09,
+        "right": 0.08,
+        "bottom": 0.12,
+        "left": 0.08
+      }
+    },
+    "decorationZones": [
+      {
+        "x": 0.08,
+        "y": 0.02,
+        "width": 0.84,
+        "height": 0.06
+      },
+      {
+        "x": 0.08,
+        "y": 0.89,
+        "width": 0.84,
+        "height": 0.054
+      },
+      {
+        "x": 0.08,
+        "y": 0.944,
+        "width": 0.84,
+        "height": 0.046
+      },
+      {
+        "x": 0.01,
+        "y": 0.01,
+        "width": 0.065,
+        "height": 0.98
+      },
+      {
+        "x": 0.925,
+        "y": 0.01,
+        "width": 0.065,
+        "height": 0.98
+      }
+    ]
+  },
+  "entry": {
+    "id": "frame_110",
+    "version": 1,
+    "name": {
+      "en": "Retro Flashback (Bingkai Retro F",
+      "id": "Kilas Retro"
+    },
+    "rights": {
+      "author": "InaBooth AI Studio",
+      "license": "Original work for Inatechno (proprietary).",
+      "origin": "Generated via inabooth-semantic-v1",
+      "created": "2026-12-28",
+      "licenseConfirmed": true
+    },
+    "definition": "{\"id\":\"frame_110\",\"version\":1,\"category\":\"retro\",\"premium\":false,\"filmSafe\":true,\"palette\":{\"paper\":4279770158,\"ink\":4294440170,\"accent\":4294099278,\"accent2\":4285579699,\"soft\":4280691783},\"layers\":[{\"type\":\"paper\",\"pattern\":\"halftone\",\"role\":\"soft\",\"opacity\":0.35},{\"type\":\"border\",\"style\":\"thick\",\"role\":\"ink\",\"inset\":0.018,\"width\":0.005},{\"type\":\"band\",\"pattern\":\"sprockets\",\"zone\":\"top\",\"role\":\"accent\",\"role2\":\"accent2\",\"thickness\":0.14},{\"type\":\"corner\",\"glyph\":\"star\",\"role\":\"accent\",\"size\":0.05},{\"type\":\"scatter\",\"glyph\":\"dot\",\"role\":\"accent2\",\"zone\":\"margins\",\"count\":16,\"size\":0.036,\"seed\":141}],\"legacy\":null,\"label\":{\"en\":\"Retro Flashback (Bingkai\",\"id\":\"Kilas Retro\"}}",
+    "sha256": "380312fc657373269345eb7d31c7c755413ed0a05f34bc982db41f3ac953af38"
+  },
+  "qualityReport": {
+    "passed": true,
+    "checks": {
+      "pngSignature": true,
+      "dimensions": {
+        "expected": "600x1800",
+        "actual": "600x1800",
+        "ok": true
+      },
+      "aspectRatio": {
+        "expected": 0.3333,
+        "actual": 0.3333,
+        "ok": true
+      },
+      "dpi300": {
+        "pixelsPerMeterX": 11811,
+        "pixelsPerMeterY": 11811,
+        "ok": true
+      },
+      "alphaChannel": {
+        "colorType": 6,
+        "hasTransparentSlots": true,
+        "ok": true
+      },
+      "fileSizeBytes": {
+        "value": 49970,
+        "maxBytes": 10485760,
+        "ok": true
+      },
+      "layoutValid": true,
+      "catalogCompatible": true
+    },
+    "problems": []
+  }
+}

@@ -1,0 +1,249 @@
+{
+  "frame": {
+    "id": "frame_102",
+    "name": {
+      "id": "Wisuda Elegan",
+      "en": "Elegant Graduation (Bingkai Kelu"
+    },
+    "category": "graduation",
+    "premium": true,
+    "filmSafe": false,
+    "palette": {
+      "paper": 4294504932,
+      "ink": 4280169768,
+      "accent": 4282219093,
+      "accent2": 4291206214,
+      "soft": 4293192411
+    },
+    "layers": [
+      {
+        "type": "paper",
+        "pattern": "linen",
+        "role": "soft",
+        "opacity": 0.35
+      },
+      {
+        "type": "border",
+        "style": "double",
+        "role": "ink",
+        "inset": 0.018,
+        "width": 0.005
+      },
+      {
+        "type": "band",
+        "pattern": "tassels",
+        "zone": "top",
+        "role": "accent",
+        "role2": "accent2",
+        "thickness": 0.14
+      },
+      {
+        "type": "corner",
+        "glyph": "cap",
+        "role": "accent",
+        "size": 0.05
+      },
+      {
+        "type": "scatter",
+        "glyph": "leaf",
+        "role": "accent2",
+        "zone": "margins",
+        "count": 15,
+        "size": 0.036,
+        "seed": 112
+      }
+    ],
+    "label": {
+      "id": "Wisuda Elegan",
+      "en": "Elegant Graduation (Bing"
+    },
+    "rights": {
+      "author": "InaBooth AI Studio",
+      "license": "Original work for Inatechno (proprietary).",
+      "origin": "Generated via inabooth-semantic-v1",
+      "created": "2026-12-28",
+      "licenseConfirmed": true
+    }
+  },
+  "layout": {
+    "schemaVersion": "1.0",
+    "format": "4r",
+    "dpi": 300,
+    "dimensions": {
+      "width": 1200,
+      "height": 1800
+    },
+    "slotCount": 4,
+    "spacing": {
+      "horizontal": 0.035,
+      "vertical": 0.028
+    },
+    "slots": [
+      {
+        "index": 1,
+        "x": 0.06,
+        "y": 0.09,
+        "width": 0.4225,
+        "height": 0.381,
+        "aspectRatio": 0.7391,
+        "pixelRect": {
+          "x": 72,
+          "y": 162,
+          "width": 507,
+          "height": 686
+        }
+      },
+      {
+        "index": 2,
+        "x": 0.5175,
+        "y": 0.09,
+        "width": 0.4225,
+        "height": 0.381,
+        "aspectRatio": 0.7391,
+        "pixelRect": {
+          "x": 621,
+          "y": 162,
+          "width": 507,
+          "height": 686
+        }
+      },
+      {
+        "index": 3,
+        "x": 0.06,
+        "y": 0.499,
+        "width": 0.4225,
+        "height": 0.381,
+        "aspectRatio": 0.7391,
+        "pixelRect": {
+          "x": 72,
+          "y": 898,
+          "width": 507,
+          "height": 686
+        }
+      },
+      {
+        "index": 4,
+        "x": 0.5175,
+        "y": 0.499,
+        "width": 0.4225,
+        "height": 0.381,
+        "aspectRatio": 0.7391,
+        "pixelRect": {
+          "x": 621,
+          "y": 898,
+          "width": 507,
+          "height": 686
+        }
+      }
+    ],
+    "safeAreas": {
+      "top": {
+        "x": 0.06,
+        "y": 0.02,
+        "width": 0.88,
+        "height": 0.06
+      },
+      "caption": {
+        "x": 0.06,
+        "y": 0.89,
+        "width": 0.88,
+        "height": 0.054
+      },
+      "footer": {
+        "x": 0.06,
+        "y": 0.944,
+        "width": 0.88,
+        "height": 0.046
+      },
+      "margin": {
+        "top": 0.09,
+        "right": 0.06,
+        "bottom": 0.12,
+        "left": 0.06
+      }
+    },
+    "decorationZones": [
+      {
+        "x": 0.06,
+        "y": 0.02,
+        "width": 0.88,
+        "height": 0.06
+      },
+      {
+        "x": 0.06,
+        "y": 0.89,
+        "width": 0.88,
+        "height": 0.054
+      },
+      {
+        "x": 0.06,
+        "y": 0.944,
+        "width": 0.88,
+        "height": 0.046
+      },
+      {
+        "x": 0.01,
+        "y": 0.01,
+        "width": 0.045,
+        "height": 0.98
+      },
+      {
+        "x": 0.945,
+        "y": 0.01,
+        "width": 0.045,
+        "height": 0.98
+      }
+    ]
+  },
+  "entry": {
+    "id": "frame_102",
+    "version": 1,
+    "name": {
+      "en": "Elegant Graduation (Bingkai Kelu",
+      "id": "Wisuda Elegan"
+    },
+    "rights": {
+      "author": "InaBooth AI Studio",
+      "license": "Original work for Inatechno (proprietary).",
+      "origin": "Generated via inabooth-semantic-v1",
+      "created": "2026-12-28",
+      "licenseConfirmed": true
+    },
+    "definition": "{\"id\":\"frame_102\",\"version\":1,\"category\":\"graduation\",\"premium\":true,\"filmSafe\":false,\"palette\":{\"paper\":4294504932,\"ink\":4280169768,\"accent\":4282219093,\"accent2\":4291206214,\"soft\":4293192411},\"layers\":[{\"type\":\"paper\",\"pattern\":\"linen\",\"role\":\"soft\",\"opacity\":0.35},{\"type\":\"border\",\"style\":\"double\",\"role\":\"ink\",\"inset\":0.018,\"width\":0.005},{\"type\":\"band\",\"pattern\":\"tassels\",\"zone\":\"top\",\"role\":\"accent\",\"role2\":\"accent2\",\"thickness\":0.14},{\"type\":\"corner\",\"glyph\":\"cap\",\"role\":\"accent\",\"size\":0.05},{\"type\":\"scatter\",\"glyph\":\"leaf\",\"role\":\"accent2\",\"zone\":\"margins\",\"count\":15,\"size\":0.036,\"seed\":112}],\"legacy\":null,\"label\":{\"en\":\"Elegant Graduation (Bing\",\"id\":\"Wisuda Elegan\"}}",
+    "sha256": "f3a0f4d9d71466bc79f06ac02efef941e34d879a32e9987d7f9f200149b7f14b"
+  },
+  "qualityReport": {
+    "passed": true,
+    "checks": {
+      "pngSignature": true,
+      "dimensions": {
+        "expected": "1200x1800",
+        "actual": "1200x1800",
+        "ok": true
+      },
+      "aspectRatio": {
+        "expected": 0.6667,
+        "actual": 0.6667,
+        "ok": true
+      },
+      "dpi300": {
+        "pixelsPerMeterX": 11811,
+        "pixelsPerMeterY": 11811,
+        "ok": true
+      },
+      "alphaChannel": {
+        "colorType": 6,
+        "hasTransparentSlots": true,
+        "ok": true
+      },
+      "fileSizeBytes": {
+        "value": 95401,
+        "maxBytes": 10485760,
+        "ok": true
+      },
+      "layoutValid": true,
+      "catalogCompatible": true
+    },
+    "problems": []
+  }
+}

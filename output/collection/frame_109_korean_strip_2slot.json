@@ -1,0 +1,221 @@
+{
+  "frame": {
+    "id": "frame_109",
+    "name": {
+      "id": "Pastel Seoul",
+      "en": "Seoul Pastel (Strip Foto Korea)"
+    },
+    "category": "korean",
+    "premium": false,
+    "filmSafe": false,
+    "palette": {
+      "paper": 4294965499,
+      "ink": 4281214528,
+      "accent": 4293430708,
+      "accent2": 4287280872,
+      "soft": 4294239984
+    },
+    "layers": [
+      {
+        "type": "paper",
+        "pattern": "dots",
+        "role": "soft",
+        "opacity": 0.35
+      },
+      {
+        "type": "border",
+        "style": "rounded",
+        "role": "ink",
+        "inset": 0.018,
+        "width": 0.005
+      },
+      {
+        "type": "band",
+        "pattern": "clouds",
+        "zone": "top",
+        "role": "accent",
+        "role2": "accent2",
+        "thickness": 0.14
+      },
+      {
+        "type": "corner",
+        "glyph": "flower",
+        "role": "accent",
+        "size": 0.05
+      },
+      {
+        "type": "scatter",
+        "glyph": "sparkle",
+        "role": "accent2",
+        "zone": "margins",
+        "count": 15,
+        "size": 0.036,
+        "seed": 133
+      }
+    ],
+    "label": {
+      "id": "Pastel Seoul",
+      "en": "Seoul Pastel (Strip Foto"
+    },
+    "rights": {
+      "author": "InaBooth AI Studio",
+      "license": "Original work for Inatechno (proprietary).",
+      "origin": "Generated via inabooth-semantic-v1",
+      "created": "2026-12-28",
+      "licenseConfirmed": true
+    }
+  },
+  "layout": {
+    "schemaVersion": "1.0",
+    "format": "strip",
+    "dpi": 300,
+    "dimensions": {
+      "width": 600,
+      "height": 1800
+    },
+    "slotCount": 2,
+    "spacing": {
+      "horizontal": 0,
+      "vertical": 0.025
+    },
+    "slots": [
+      {
+        "index": 1,
+        "x": 0.08,
+        "y": 0.09,
+        "width": 0.84,
+        "height": 0.3825,
+        "aspectRatio": 0.7315,
+        "pixelRect": {
+          "x": 48,
+          "y": 162,
+          "width": 504,
+          "height": 689
+        }
+      },
+      {
+        "index": 2,
+        "x": 0.08,
+        "y": 0.4975,
+        "width": 0.84,
+        "height": 0.3825,
+        "aspectRatio": 0.7315,
+        "pixelRect": {
+          "x": 48,
+          "y": 896,
+          "width": 504,
+          "height": 689
+        }
+      }
+    ],
+    "safeAreas": {
+      "top": {
+        "x": 0.08,
+        "y": 0.02,
+        "width": 0.84,
+        "height": 0.06
+      },
+      "caption": {
+        "x": 0.08,
+        "y": 0.89,
+        "width": 0.84,
+        "height": 0.054
+      },
+      "footer": {
+        "x": 0.08,
+        "y": 0.944,
+        "width": 0.84,
+        "height": 0.046
+      },
+      "margin": {
+        "top": 0.09,
+        "right": 0.08,
+        "bottom": 0.12,
+        "left": 0.08
+      }
+    },
+    "decorationZones": [
+      {
+        "x": 0.08,
+        "y": 0.02,
+        "width": 0.84,
+        "height": 0.06
+      },
+      {
+        "x": 0.08,
+        "y": 0.89,
+        "width": 0.84,
+        "height": 0.054
+      },
+      {
+        "x": 0.08,
+        "y": 0.944,
+        "width": 0.84,
+        "height": 0.046
+      },
+      {
+        "x": 0.01,
+        "y": 0.01,
+        "width": 0.065,
+        "height": 0.98
+      },
+      {
+        "x": 0.925,
+        "y": 0.01,
+        "width": 0.065,
+        "height": 0.98
+      }
+    ]
+  },
+  "entry": {
+    "id": "frame_109",
+    "version": 1,
+    "name": {
+      "en": "Seoul Pastel (Strip Foto Korea)",
+      "id": "Pastel Seoul"
+    },
+    "rights": {
+      "author": "InaBooth AI Studio",
+      "license": "Original work for Inatechno (proprietary).",
+      "origin": "Generated via inabooth-semantic-v1",
+      "created": "2026-12-28",
+      "licenseConfirmed": true
+    },
+    "definition": "{\"id\":\"frame_109\",\"version\":1,\"category\":\"korean\",\"premium\":false,\"filmSafe\":false,\"palette\":{\"paper\":4294965499,\"ink\":4281214528,\"accent\":4293430708,\"accent2\":4287280872,\"soft\":4294239984},\"layers\":[{\"type\":\"paper\",\"pattern\":\"dots\",\"role\":\"soft\",\"opacity\":0.35},{\"type\":\"border\",\"style\":\"rounded\",\"role\":\"ink\",\"inset\":0.018,\"width\":0.005},{\"type\":\"band\",\"pattern\":\"clouds\",\"zone\":\"top\",\"role\":\"accent\",\"role2\":\"accent2\",\"thickness\":0.14},{\"type\":\"corner\",\"glyph\":\"flower\",\"role\":\"accent\",\"size\":0.05},{\"type\":\"scatter\",\"glyph\":\"sparkle\",\"role\":\"accent2\",\"zone\":\"margins\",\"count\":15,\"size\":0.036,\"seed\":133}],\"legacy\":null,\"label\":{\"en\":\"Seoul Pastel (Strip Foto\",\"id\":\"Pastel Seoul\"}}",
+    "sha256": "f87217397706e2fefceb0bcd72029060b579bcf96b9855297c7fb74dd2e1aa9e"
+  },
+  "qualityReport": {
+    "passed": true,
+    "checks": {
+      "pngSignature": true,
+      "dimensions": {
+        "expected": "600x1800",
+        "actual": "600x1800",
+        "ok": true
+      },
+      "aspectRatio": {
+        "expected": 0.3333,
+        "actual": 0.3333,
+        "ok": true
+      },
+      "dpi300": {
+        "pixelsPerMeterX": 11811,
+        "pixelsPerMeterY": 11811,
+        "ok": true
+      },
+      "alphaChannel": {
+        "colorType": 6,
+        "hasTransparentSlots": true,
+        "ok": true
+      },
+      "fileSizeBytes": {
+        "value": 44556,
+        "maxBytes": 10485760,
+        "ok": true
+      },
+      "layoutValid": true,
+      "catalogCompatible": true
+    },
+    "problems": []
+  }
+}

@@ -1,0 +1,249 @@
+{
+  "frame": {
+    "id": "frame_114",
+    "name": {
+      "id": "Pesta Meriah",
+      "en": "Festive Birthday (Pesta Ulang Ta"
+    },
+    "category": "birthday",
+    "premium": false,
+    "filmSafe": false,
+    "palette": {
+      "paper": 4279770158,
+      "ink": 4294440170,
+      "accent": 4294099278,
+      "accent2": 4285579699,
+      "soft": 4280691783
+    },
+    "layers": [
+      {
+        "type": "paper",
+        "pattern": "stripes",
+        "role": "soft",
+        "opacity": 0.35
+      },
+      {
+        "type": "border",
+        "style": "zigzag",
+        "role": "ink",
+        "inset": 0.018,
+        "width": 0.005
+      },
+      {
+        "type": "band",
+        "pattern": "bunting",
+        "zone": "top",
+        "role": "accent",
+        "role2": "accent2",
+        "thickness": 0.14
+      },
+      {
+        "type": "corner",
+        "glyph": "star",
+        "role": "accent",
+        "size": 0.05
+      },
+      {
+        "type": "scatter",
+        "glyph": "balloon",
+        "role": "accent2",
+        "zone": "margins",
+        "count": 13,
+        "size": 0.036,
+        "seed": 152
+      }
+    ],
+    "label": {
+      "id": "Pesta Meriah",
+      "en": "Festive Birthday (Pesta "
+    },
+    "rights": {
+      "author": "InaBooth AI Studio",
+      "license": "Original work for Inatechno (proprietary).",
+      "origin": "Generated via inabooth-semantic-v1",
+      "created": "2026-12-28",
+      "licenseConfirmed": true
+    }
+  },
+  "layout": {
+    "schemaVersion": "1.0",
+    "format": "4r",
+    "dpi": 300,
+    "dimensions": {
+      "width": 1200,
+      "height": 1800
+    },
+    "slotCount": 4,
+    "spacing": {
+      "horizontal": 0.035,
+      "vertical": 0.028
+    },
+    "slots": [
+      {
+        "index": 1,
+        "x": 0.06,
+        "y": 0.09,
+        "width": 0.4225,
+        "height": 0.381,
+        "aspectRatio": 0.7391,
+        "pixelRect": {
+          "x": 72,
+          "y": 162,
+          "width": 507,
+          "height": 686
+        }
+      },
+      {
+        "index": 2,
+        "x": 0.5175,
+        "y": 0.09,
+        "width": 0.4225,
+        "height": 0.381,
+        "aspectRatio": 0.7391,
+        "pixelRect": {
+          "x": 621,
+          "y": 162,
+          "width": 507,
+          "height": 686
+        }
+      },
+      {
+        "index": 3,
+        "x": 0.06,
+        "y": 0.499,
+        "width": 0.4225,
+        "height": 0.381,
+        "aspectRatio": 0.7391,
+        "pixelRect": {
+          "x": 72,
+          "y": 898,
+          "width": 507,
+          "height": 686
+        }
+      },
+      {
+        "index": 4,
+        "x": 0.5175,
+        "y": 0.499,
+        "width": 0.4225,
+        "height": 0.381,
+        "aspectRatio": 0.7391,
+        "pixelRect": {
+          "x": 621,
+          "y": 898,
+          "width": 507,
+          "height": 686
+        }
+      }
+    ],
+    "safeAreas": {
+      "top": {
+        "x": 0.06,
+        "y": 0.02,
+        "width": 0.88,
+        "height": 0.06
+      },
+      "caption": {
+        "x": 0.06,
+        "y": 0.89,
+        "width": 0.88,
+        "height": 0.054
+      },
+      "footer": {
+        "x": 0.06,
+        "y": 0.944,
+        "width": 0.88,
+        "height": 0.046
+      },
+      "margin": {
+        "top": 0.09,
+        "right": 0.06,
+        "bottom": 0.12,
+        "left": 0.06
+      }
+    },
+    "decorationZones": [
+      {
+        "x": 0.06,
+        "y": 0.02,
+        "width": 0.88,
+        "height": 0.06
+      },
+      {
+        "x": 0.06,
+        "y": 0.89,
+        "width": 0.88,
+        "height": 0.054
+      },
+      {
+        "x": 0.06,
+        "y": 0.944,
+        "width": 0.88,
+        "height": 0.046
+      },
+      {
+        "x": 0.01,
+        "y": 0.01,
+        "width": 0.045,
+        "height": 0.98
+      },
+      {
+        "x": 0.945,
+        "y": 0.01,
+        "width": 0.045,
+        "height": 0.98
+      }
+    ]
+  },
+  "entry": {
+    "id": "frame_114",
+    "version": 1,
+    "name": {
+      "en": "Festive Birthday (Pesta Ulang Ta",
+      "id": "Pesta Meriah"
+    },
+    "rights": {
+      "author": "InaBooth AI Studio",
+      "license": "Original work for Inatechno (proprietary).",
+      "origin": "Generated via inabooth-semantic-v1",
+      "created": "2026-12-28",
+      "licenseConfirmed": true
+    },
+    "definition": "{\"id\":\"frame_114\",\"version\":1,\"category\":\"birthday\",\"premium\":false,\"filmSafe\":false,\"palette\":{\"paper\":4279770158,\"ink\":4294440170,\"accent\":4294099278,\"accent2\":4285579699,\"soft\":4280691783},\"layers\":[{\"type\":\"paper\",\"pattern\":\"stripes\",\"role\":\"soft\",\"opacity\":0.35},{\"type\":\"border\",\"style\":\"zigzag\",\"role\":\"ink\",\"inset\":0.018,\"width\":0.005},{\"type\":\"band\",\"pattern\":\"bunting\",\"zone\":\"top\",\"role\":\"accent\",\"role2\":\"accent2\",\"thickness\":0.14},{\"type\":\"corner\",\"glyph\":\"star\",\"role\":\"accent\",\"size\":0.05},{\"type\":\"scatter\",\"glyph\":\"balloon\",\"role\":\"accent2\",\"zone\":\"margins\",\"count\":13,\"size\":0.036,\"seed\":152}],\"legacy\":null,\"label\":{\"en\":\"Festive Birthday (Pesta \",\"id\":\"Pesta Meriah\"}}",
+    "sha256": "23f1887af039456a524fcd704f7be3d64dae2c72c0abb350ec4bf9bb2f50d881"
+  },
+  "qualityReport": {
+    "passed": true,
+    "checks": {
+      "pngSignature": true,
+      "dimensions": {
+        "expected": "1200x1800",
+        "actual": "1200x1800",
+        "ok": true
+      },
+      "aspectRatio": {
+        "expected": 0.6667,
+        "actual": 0.6667,
+        "ok": true
+      },
+      "dpi300": {
+        "pixelsPerMeterX": 11811,
+        "pixelsPerMeterY": 11811,
+        "ok": true
+      },
+      "alphaChannel": {
+        "colorType": 6,
+        "hasTransparentSlots": true,
+        "ok": true
+      },
+      "fileSizeBytes": {
+        "value": 91316,
+        "maxBytes": 10485760,
+        "ok": true
+      },
+      "layoutValid": true,
+      "catalogCompatible": true
+    },
+    "problems": []
+  }
+}

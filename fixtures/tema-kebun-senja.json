@@ -1,0 +1,53 @@
+{
+  "candidate": {
+    "theme": {
+      "title": { "id": "Kebun Senja", "en": "Twilight Garden" },
+      "body": {
+        "id": "Daun, bunga, dan warna hangat untuk momen bersama.",
+        "en": "Leaves, flowers, and warm colors for shared moments."
+      }
+    },
+    "frame": {
+      "name": { "id": "Bunga Senja", "en": "Twilight Blooms" },
+      "category": "seasonal",
+      "palette": {
+        "paper": 4294964454,
+        "ink": 4282000458,
+        "accent": 4292245604,
+        "accent2": 4281374336,
+        "soft": 4293908969
+      },
+      "layers": [
+        { "type": "paper", "pattern": "linen", "role": "soft", "opacity": 0.4 },
+        {
+          "type": "border",
+          "style": "scallop",
+          "role": "ink",
+          "inset": 0.018,
+          "width": 0.004
+        },
+        { "type": "corner", "glyph": "flower", "role": "accent", "size": 0.05 },
+        {
+          "type": "scatter",
+          "glyph": "leaf",
+          "role": "accent2",
+          "zone": "margins",
+          "count": 12,
+          "size": 0.04,
+          "seed": 782
+        }
+      ],
+      "label": { "id": "Kebun Senja", "en": "Twilight Garden" }
+    }
+  },
+  "review": {
+    "frameId": "frame_901",
+    "version": 1,
+    "premium": false,
+    "filmSafe": false,
+    "campaignId": "kebun_senja",
+    "start": "2027-05-01",
+    "end": "2027-05-15",
+    "created": "2026-12-17"
+  }
+}

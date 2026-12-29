@@ -1,0 +1,19 @@
+{
+  "name": "inabooth-ai-generator",
+  "version": "0.1.0",
+  "private": true,
+  "engines": {
+    "node": ">=20.19.0"
+  },
+  "scripts": {
+    "build": "tsc",
+    "lint": "tsc --noEmit && node --check tools/prepare-draft.cjs && node --check test/prepare-draft.test.cjs && node --check backend/dev/server.cjs && node --check test/catalog-api.test.cjs",
+    "test": "npm run build && node --test test/*.test.cjs",
+    "draft": "node tools/prepare-draft.cjs",
+    "dev:backend": "npm run build && node backend/dev/server.cjs"
+  },
+  "devDependencies": {
+    "typescript": "5.9.3",
+    "@types/node": "22.19.13"
+  }
+}
